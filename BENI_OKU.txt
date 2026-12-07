@@ -1,0 +1,52 @@
+======================================================================
+DEPREM GÜVENLİK SİMÜLASYONU – KURULUMSUZ WINDOWS KULLANIM KILAVUZU
+======================================================================
+
+Bu klasör, Unity, Visual Studio veya .NET SDK kurulumu gerektirmeden
+Windows 10/11 (64-bit) bilgisayarlarda doğrudan çalıştırılmak üzere
+hazırlanmıştır.
+
+1. BAŞLATMA
+----------------------------------------------------------------------
+- "DepremSimulasyonuLauncher.exe" dosyasına çift tıklayın.
+- İki başlatma seçeneği vardır:
+  a) Oyunu Başlat (Gemini + Sesli):
+     Google AI Studio'dan (https://aistudio.google.com/apikey) alınan
+     ücretsiz Gemini API anahtarını maskeli alana yapıştırıp
+     "Anahtarı Kaydet / Güncelle" butonuna tıklayın, ardından
+     "Oyunu Başlat (Gemini + Sesli)" butonuna basın.
+     Başlatıcı, yerel ara sunucuyu (127.0.0.1:5088) otomatik açar,
+     sağlık kontrolünü doğrular ve oyunu başlatır. Oyun kapandığında
+     yerel ara sunucu otomatik olarak kapatılır.
+  b) Çevrimdışı Başlat:
+     API anahtarı veya internet bağlantısı olmadan tüm iki aşamalı
+     deprem simülasyonunu yerleşik yazılı çevrimdışı eğitim
+     diyaloglarıyla oynayabilirsiniz. Bu modda sesli özellikler
+     pasif olur ve hiçbir API isteği gönderilmez.
+
+2. API ANAHTARI VE GİZLİLİK GÜVENLİĞİ
+----------------------------------------------------------------------
+- Girdiğiniz API anahtarı oyun klasörüne veya kaynak dosyalara yazılmaz.
+- Yalnızca Windows DPAPI (CurrentUser) ile şifrelenerek kullanıcı
+  profiliniz altında (%LOCALAPPDATA%\DepremGuvenlikSimulasyonu\)
+  saklanır; istediğiniz zaman başlatıcı üzerinden güncellenebilir
+  veya silinebilir.
+- Ücretsiz Gemini API katmanında ses ve soru verileri Google tarafından
+  işlenebilir; mikrofonla veya yazılı sohbette kişisel/hassas bilgi
+  paylaşmayın.
+
+3. TEMEL OYUN KONTROLLERİ
+----------------------------------------------------------------------
+- WASD / Fare     : Hareket ve bakış
+- E               : Kapı aç/kapa, eşya sabitle (12 eşya), deprem
+                    çantası incele, çıkış kolisini kenara çek
+- F               : Konuşabilen 9 nesne ile diyalog aç (2. Deneyim)
+- C veya Ctrl     : Çömelme (Çök-Kapan-Tutun)
+- T               : Masa altında tutunma / yerinde baş-ense koruma
+- L               : 2. Deneyimde "Sabitlenmemiş Eşyalar" listesini
+                    aç/kapa
+- H               : 2. Deneyimde "Hazırlığımı Tamamladım" onayı
+- ESC             : Diyaloğu kapat / Fare imlecini aç-kilitle
+- F3              : FPS göstergesi aç/kapa
+- F6 / F7         : (Geliştirici testi) Manuel deprem / Tam sıfırlama
+======================================================================
